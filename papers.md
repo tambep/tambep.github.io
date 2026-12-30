@@ -96,7 +96,6 @@ title: Papers
       <h2><a href="https://www.annualreviews.org/content/journals/10.1146/annurev-orgpsych-031325-094642">The Behavioral Consequences of Artificial Intelligence at Work: Rethinking Jobs, Skills, and Organizations</a></h2>
       <p class="paper-authors">With <a href="https://mgmt.wharton.upenn.edu/profile/cappelli/">Peter Cappelli</a> and <a href="https://mgmt.wharton.upenn.edu/profile/brookx/">Brook Jiang</a>.</p>
       <p class="item-meta">Annual Review of Organizational Psychology and Organizational Behavior, 2026</p>
-      <p>Published online August 17, 2026. <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-orgpsych-031325-094642">Read the Review in Advance</a>.</p>
     </article>
 
     <article class="paper-item">
